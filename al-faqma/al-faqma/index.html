@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مطعم الفقمة | Al Faqma</title>
+<meta name="description" content="مطعم الفقمة: أكلات عراقية أصيلة، اطلب عبر واتساب.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><a class="logo" href="#top">الفقمة <small>Al Faqma</small></a>
+<nav><a href="#offers">العروض</a><a href="#menu">القائمة</a><a href="#contact">زورونا</a></nav>
+<button id="openCart" class="btn">السلة <b id="count">0</b></button></header>
+<main id="top">
+<section class="hero">
+ <div><h1>على نار الحطب،<br>وعلى أصول بغداد</h1>
+ <p>مسكوف وقوزي ودولمة تُطبخ كما في بيت الجدّة. اختر أكلتك وأرسل الطلب بضغطة واحدة.</p>
+ <a class="btn" href="#menu">اطلب الآن</a> <a class="btn ghost wa" target="_blank">راسلنا على واتساب</a>
+ <p id="status"></p></div>
+ <figure class="arch"><img id="heroImg" alt="شواء السمك المسكوف"></figure>
+</section>
+<div class="steps"></div>
+<section id="offers"><h2>عروض اللمّة</h2><div id="offerList" class="offers"></div></section>
+<section id="menu"><h2>قائمة الطعام</h2><div id="tabs" role="group" aria-label="أقسام القائمة"></div><div id="dishes"></div></section>
+<section id="contact"><h2>تفضّلوا عدنا</h2><div class="contact"><div id="info"></div>
+<iframe id="map" title="موقع المطعم" loading="lazy"></iframe></div></section>
+</main>
+<footer><p>© 2026 مطعم الفقمة</p><details><summary>مصادر الصور (ويكيميديا كومنز)</summary><ul id="credits"></ul></details></footer>
+<dialog id="cart" aria-label="سلة الطلبات">
+ <div class="head"><h2>طلبك</h2><button id="closeCart" class="btn ghost">إغلاق</button></div>
+ <div id="lines"></div><p class="total">المجموع: <b id="total"></b></p>
+ <form id="order">
+  <input name="name" placeholder="الاسم" required>
+  <select name="type"><option>توصيل</option><option>استلام من المطعم</option></select>
+  <input name="address" placeholder="العنوان (للتوصيل)">
+  <textarea name="notes" placeholder="ملاحظات، مثلاً: بدون بصل"></textarea>
+  <button class="btn">أرسل الطلب عبر واتساب</button>
+ </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>
